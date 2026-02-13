@@ -4,47 +4,23 @@ A calendar widget for [Filament](https://filamentphp.com) admin panels, powered 
 
 ## Screenshots
 
-### Month View
+### Calendar (without filters)
 
-![Calendar Month View](docs/screenshots/calendar-month-view.png)
+![Calendar without filters](docs/screenshots/without-filter.png)
 
-Full monthly grid with events displayed in day cells. Click any day to open the date modal.
+Full calendar grid with month/week/day views. Click any day to open the date modal.
 
-### Week View
+### Calendar (with filters)
 
-![Calendar Week View](docs/screenshots/calendar-week-view.png)
-
-Time-grid layout showing a full week with hourly slots.
-
-### Day View
-
-![Calendar Day View](docs/screenshots/calendar-day-view.png)
-
-Single-day view with detailed time slots.
-
-### Filters
-
-![Calendar Filters](docs/screenshots/calendar-filters.png)
+![Calendar with filters](docs/screenshots/with-filter.png)
 
 Optional filter bar (staff, service, status, event type) to narrow displayed events. Override `filtersForm()` to add your own filters.
 
-### Date Click Modal
+### Create / Edit Event Modal
 
-![Date Click Modal](docs/screenshots/calendar-date-click-modal.png)
+![Create and Edit Event Modal](docs/screenshots/create-edit-event.png)
 
-Click a date cell to open a modal showing scheduled events and actions (+ Appointment, + Event).
-
-### Create Event Modal
-
-![Create Event Modal](docs/screenshots/calendar-create-event.png)
-
-Create events with title, date, time range, and color picker. Fully customizable via Filament Actions.
-
-### Edit Event Modal
-
-![Edit Event Modal](docs/screenshots/calendar-edit-event.png)
-
-Click an event to edit (modal for custom events) or redirect (for appointments with URL).
+Create events with title, date, time range, and color picker. Click an event to edit (modal for custom events) or redirect (for appointments with URL). Fully customizable via Filament Actions.
 
 ---
 
