@@ -202,7 +202,7 @@ Each event returned by `getEvents()` must be an array with:
 If you use custom Tailwind classes in the calendar modal, add the package views to your Filament theme's `@source` in `resources/css/filament/admin/theme.css`:
 
 ```css
-@source '../../../../packages/filament-calendar/resources/views/**/*.blade.php';
+@source '../../../../vendor/theabhishekin/filament-calendar/resources/views/**/*.blade.php'
 ```
 
 ## Configuration
